@@ -1,0 +1,13 @@
+<root BTCPP_format="4">
+  <BehaviorTree ID="ActivationSubtree">
+    <Sequence name="SystemStartup">
+      
+      <LifecycleControl module_name="Lidar_Driver" />
+      <LifecycleControl module_name="Camera_Driver" />
+      <LifecycleControl module_name="Navigation_Stack" />
+      <LifecycleControl module_name="Arm_Controller" />
+      
+      <AlwaysSuccess name="System_Ready_Log" />
+    </Sequence>
+  </BehaviorTree>
+</root>

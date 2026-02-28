@@ -1,0 +1,13 @@
+<root BTCPP_format="4">
+  <include path="activation.xml"/>
+
+  <BehaviorTree ID="MainTree">
+    <Sequence name="TopLevel">
+      
+      <SubTree ID="ActivationSubtree" _autoremap="true" />
+
+      <AlwaysSuccess name="Mission_Started" />
+
+    </Sequence>
+  </BehaviorTree>
+</root>
